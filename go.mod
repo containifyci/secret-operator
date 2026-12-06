@@ -4,7 +4,7 @@ go 1.26.0
 
 require (
 	cloud.google.com/go/secretmanager v1.24.0
-	github.com/containifyci/go-self-update v0.2.7
+	github.com/containifyci/go-self-update v0.3.0
 	github.com/golang/protobuf v1.5.4
 	github.com/stretchr/testify v1.12.1
 	google.golang.org/api v0.317.0
